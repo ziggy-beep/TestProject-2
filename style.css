@@ -1,0 +1,147 @@
+/* Custom styles for the Musical Instruments Shop */
+
+:root {
+    --primary-color: #d63384; /* Based on the pinkish header color */
+    --dark-bg: #212529;
+    --light-bg: #f8f9fa;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+}
+
+.navbar {
+    background-color: var(--dark-bg) !important;
+}
+
+.navbar-brand, .nav-link {
+    color: #fff !important;
+}
+
+.nav-link:hover {
+    color: var(--primary-color) !important;
+}
+
+.hero-section {
+    background-color: #d15c6e;
+    color: white;
+    padding: 60px 0;
+    text-align: center;
+}
+
+.search-bar-container {
+    background: white;
+    padding: 10px;
+    border-radius: 5px;
+    display: flex;
+    max-width: 900px;
+    margin: 20px auto;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.search-bar-container input, .search-bar-container select {
+    border: none;
+    padding: 10px;
+    flex: 1;
+    border-right: 1px solid #ddd;
+}
+
+.search-bar-container button {
+    background-color: #212529;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 0 5px 5px 0;
+}
+
+.section-title {
+    border-bottom: 2px solid #ddd;
+    padding-bottom: 10px;
+    margin-bottom: 30px;
+    font-weight: bold;
+}
+
+.product-card {
+    border: 1px solid #eee;
+    padding: 15px;
+    margin-bottom: 20px;
+    transition: transform 0.3s;
+    background: #fff;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.product-image {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+.price-tag {
+    color: white;
+    background: var(--primary-color);
+    padding: 5px 10px;
+    font-weight: bold;
+    display: inline-block;
+}
+
+.footer {
+    background-color: #fff;
+    padding: 50px 0;
+    border-top: 1px solid #eee;
+}
+
+.footer h5 {
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.footer ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer ul li {
+    margin-bottom: 10px;
+}
+
+.footer ul li a {
+    color: #666;
+    text-decoration: none;
+}
+
+.footer ul li a:hover {
+    color: var(--primary-color);
+}
+
+.sidebar {
+    background: #fdfdfd;
+    padding: 20px;
+    border: 1px solid #eee;
+}
+
+.sidebar h2 {
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .search-bar-container {
+        flex-direction: column;
+    }
+    .search-bar-container input, .search-bar-container select {
+        border-right: none;
+        border-bottom: 1px solid #ddd;
+    }
+    .search-bar-container button {
+        border-radius: 5px;
+        margin-top: 10px;
+    }
+}

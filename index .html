@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Computer Shop</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-music me-2"></i> COMPUTER SHOP
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="index.html"><i class="fas fa-home"></i>
+                            HOME</a></li>
+                    <li class="nav-item"><a class="nav-link" href="search.html"><i class="fas fa-th-list"></i>
+                            COLLECTIONS</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#"><i class="fas fa-shopping-cart"></i> PURCHASE
+                            LIST</a></li>
+                    <li class="nav-item"><a class="nav-link btn btn-danger text-white px-3 ms-lg-2" href="#">POST AN
+                            ADD</a></li>
+                    <li class="nav-item"><a class="nav-link ms-lg-2" href="#">LOGIN</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero-section">
+        <div class="container">
+            <h1>COMPUTERS</h1>
+            <p class="lead">Buying and selling couldn't be this simpler</p>
+
+            <div class="search-bar-container">
+                <select class="form-select">
+                    <option selected>ALL categories</option>
+                    <option>DESKTOPS</option>
+                    <option>LAPTOPS</option>
+                </select>
+                <input type="text" class="form-control" placeholder="what do you search for?">
+                <input type="text" class="form-control" placeholder="country">
+                <button type="button">search</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="container my-5">
+        <section class="mb-5">
+            <h3 class="section-title">HOT ADS</h3>
+            <div id="hotAdsCarousel" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <div class="row align-items-center bg-light p-4 rounded">
+                            <div class="col-md-6">
+                                <img src="pictures/Computer2.jpg" class="d-block w-100 rounded" alt="Hot Ad">
+                            </div>
+                            <div class="col-md-6 mt-3 mt-md-0">
+                                <h6>All variety</h6>
+                                <h3>Buy Instruments & Equipment Online – 30-Day-Money-Back-Guarantee</h3>
+                                <p>Occasionally it’s love at first sight, but sometimes you may be unhappy with a
+                                    product’s performance, or you may just change your mind. Have no fear, because we
+                                    provide our customers with up to 30 days to return the item for either money back or
+                                    store credit.</p>
+                                <p><strong>by che nsoh</strong></p>
+                                <p><i class="fas fa-map-marker-alt"></i> Location: Buea</p>
+                                <div class="d-flex align-items-center">
+                                    <span class="price-tag me-3">$150</span>
+                                    <button class="btn btn-outline-danger"><i class="fas fa-shopping-cart"></i> Purchase
+                                        details</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#hotAdsCarousel"
+                    data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon bg-dark rounded-circle"></span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#hotAdsCarousel"
+                    data-bs-slide="next">
+                    <span class="carousel-control-next-icon bg-dark rounded-circle"></span>
+                </button>
+            </div>
+        </section>
+
+        <section class="mb-5">
+            <h4 class="section-title">lenovo</h4>
+            <div class="row">
+                <!-- Product 1 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="product-card">
+                        <a href="search.html">
+                            <img src="pictures/Computer2.jpg" class="product-image" alt="Product">
+                        </a>
+                        <h6>An extreme lenovo HT6 gaming PC</h6>
+                        <p class="text-muted small">brand new | from cameroon Bafoussam</p>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <span class="fw-bold">280$</span>
+                            <button class="btn btn-sm btn-outline-secondary">+</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Product 2 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="product-card">
+                        <a href="search.html">
+                            <img src="pictures/Computer3.jpg" class="product-image" alt="Product">
+                        </a>
+                        <h6>An extreme lenovo HT5 gaming PC</h6>
+                        <p class="text-muted small">brand new | from cameroon Bafoussam</p>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <span class="fw-bold">240$</span>
+                            <button class="btn btn-sm btn-outline-secondary">+</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Product 3 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="product-card">
+                        <a href="search.html">
+                            <img src="pictures/Computer4.jpg" class="product-image" alt="Product">
+                        </a>
+                        <h6>An extreme lenovo HT4 gaming PC</h6>
+                        <p class="text-muted small">brand new | from cameroon Bafoussam</p>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <span class="fw-bold">230$</span>
+                            <button class="btn btn-sm btn-outline-secondary">+</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Product 4 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="product-card">
+                        <a href="search.html">
+                            <img src="pictures/Computer5.jpg" class="product-image" alt="Product">
+                        </a>
+                        <h6>An extreme lenovo HT3 gaming PC</h6>
+                        <p class="text-muted small">brand new | from cameroon Bafoussam</p>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <span class="fw-bold">210$</span>
+                            <button class="btn btn-sm btn-outline-secondary">+</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Category: TCL HISENSE AND SAMSUNG -->
+        <section class="mb-5">
+            <h4 class="section-title">DELL LAPTOP</h4>
+            <div class="row">
+                <!-- Product 5 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="product-card">
+                        <a href="search.html">
+                            <img src="pictures/Laptop2.jpg" class="product-image" alt="Product">
+                        </a>
+                        <h6>DELL latitude 5590</h6>
+                        <p class="text-muted small">brand new | from cameroon Bafoussam</p>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <span class="fw-bold">400$</span>
+                            <button class="btn btn-sm btn-outline-secondary">+</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Add more as needed -->
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4 mb-lg-0">
+                    <h5>COMPUTER SHOP</h5>
+                    <p class="text-muted small">Entire contents Copyright © for The best shop Inc. The best shop is yet
+                        to be a registered trademark of XXX Inc. All Rights Reserved.</p>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4 mb-md-0">
+                    <h5>OUR SERVICES</h5>
+                    <div class="row">
+                        <div class="col-6">
+                            <ul>
+                                <li><a href="#">payment option</a></li>
+                                <li><a href="#">delivery information</a></li>
+                                <li><a href="#">click and collect</a></li>
+                                <li><a href="#">Need help</a></li>
+                                <li><a href="#">FAQ</a></li>
+                            </ul>
+                        </div>
+                        <div class="col-6">
+                            <ul>
+                                <li><a href="#">Payment methods</a></li>
+                                <li><a href="#">Secure shipping</a></li>
+                                <li><a href="#">Directions</a></li>
+                                <li><a href="#">Shipping Info</a></li>
+                                <li><a href="#">Gift Certificates</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <h5>OUR POLICIES</h5>
+                    <div class="row">
+                        <div class="col-6">
+                            <ul>
+                                <li><a href="#">Return</a></li>
+                                <li><a href="#">Security</a></li>
+                                <li><a href="#">Privacy</a></li>
+                                <li><a href="#">Terms & Conditions</a></li>
+                            </ul>
+                        </div>
+                        <div class="col-6">
+                            <ul>
+                                <li><a href="index.html">HOME</a></li>
+                                <li><a href="#">SIGN IN</a></li>
+                                <li><a href="#">SIGN UP</a></li>
+                                <li><a href="#">FAQS</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <hr>
+            <div class="text-center text-muted small mt-4">
+                <p>This website was designed by <a href="https://github.com/ziggy-beep" target="_blank">KAMGAM EKO</a> ©
+                    Copyright 2020 - 2026</p>
+                <div class="social-icons mt-2">
+                    <a href="#" class="text-muted me-3"><i class="fab fa-facebook"></i></a>
+                    <a href="#" class="text-muted me-3"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="text-muted me-3"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="text-muted"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
